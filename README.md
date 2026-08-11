@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Biotechnology student at NIT Durgapur, bridging the gap between life sciences and software engineering. Passioned about building scalable web utilities and solving complex algorithmic challenges
+Biotechnology student at NIT Durgapur, bridging the gap between life sciences and software engineering. Passioned about building scalable web utilities and solving complex algorithmic challenges.
 
 - 🔭 **Current Focus:** Full-Stack Web Development & Competitive Programming.
 - 🌱 **Learning & Research:** Nanomedicine modeling, advanced data structures, and algorithmic optimization.
